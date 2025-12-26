@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['fire']
+
+roboflow:
+  workspace: hoangs-workspace
+  project: fire-detection-7mwwq-s4hr7
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/hoangs-workspace/fire-detection-7mwwq-s4hr7/dataset/1

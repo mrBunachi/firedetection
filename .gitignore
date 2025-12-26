@@ -1,0 +1,17 @@
+# Môi trường ảo
+venv/
+.env
+
+# Dữ liệu ảnh 
+data/train/
+data/valid/
+data/test/
+
+# Kết quả training dư thừa
+runs/detect/yolo_fire_det/weights/last.pt
+runs/detect/yolo_fire_det2/
+*.log
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
